@@ -1,0 +1,17 @@
+{
+  "intersections": [
+    {
+      "id": "center",
+      "lanes": [
+        {"id": "north_in_0", "priority": "HIGHWAY"},
+        {"id": "north_in_1", "priority": "HIGHWAY"},
+        {"id": "south_in_0", "priority": "CITY"},
+        {"id": "south_in_1", "priority": "CITY", "tram_present": true},
+        {"id": "east_in_0", "priority": "CONNECTOR"},
+        {"id": "east_in_1", "priority": "CONNECTOR"},
+        {"id": "west_in_0", "priority": "CITY"}
+      ]
+    }
+  ]
+}
+

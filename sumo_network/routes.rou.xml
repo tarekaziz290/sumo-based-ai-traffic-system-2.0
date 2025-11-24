@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" maxSpeed="50.0"/>
+    <vType id="tram" accel="1.0" decel="3.0" sigma="0.3" length="20.0" maxSpeed="30.0"/>
+    <vType id="emergency" accel="3.0" decel="5.0" sigma="0.2" length="6.0" maxSpeed="60.0" color="1,0,0"/>
+    
+    <route id="route_ns" edges="north_in south_out"/>
+    <route id="route_sn" edges="south_in north_out"/>
+    <route id="route_ew" edges="east_in west_out"/>
+    <route id="route_we" edges="west_in east_out"/>
+    <route id="route_ne" edges="north_in east_out"/>
+    <route id="route_sw" edges="south_in west_out"/>
+    
+    <flow id="flow_ns" type="car" route="route_ns" begin="0" end="3600" period="5" departLane="best"/>
+    <flow id="flow_sn" type="car" route="route_sn" begin="0" end="3600" period="6" departLane="best"/>
+    <flow id="flow_ew" type="car" route="route_ew" begin="0" end="3600" period="7" departLane="best"/>
+    <flow id="flow_we" type="car" route="route_we" begin="0" end="3600" period="8" departLane="best"/>
+    <flow id="flow_ne" type="car" route="route_ne" begin="0" end="3600" period="12" departLane="best"/>
+    <flow id="flow_sw" type="car" route="route_sw" begin="0" end="3600" period="15" departLane="best"/>
+    
+    <flow id="flow_tram" type="tram" route="route_ns" begin="100" end="3600" period="120" departLane="0"/>
+    
+    <flow id="flow_emergency" type="emergency" route="route_ew" begin="500" end="3600" period="600" departLane="best"/>
+</routes>
+

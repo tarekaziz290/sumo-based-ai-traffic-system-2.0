@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="intersection.net.xml"/>
+        <route-files value="routes.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1.0"/>
+    </time>
+    <processing>
+        <ignore-route-errors value="true"/>
+        <ignore-junction-blocker value="5"/>
+    </processing>
+    <report>
+        <verbose value="true"/>
+        <no-warnings value="false"/>
+    </report>
+</configuration>
+
